@@ -1,0 +1,26 @@
+{
+  "telco": {
+    "model": "LightGBM",
+    "yontem": "Random Oversampling",
+    "f1": 0.6388,
+    "precision": 0.5431,
+    "recall": 0.7754,
+    "accuracy": 0.7672,
+    "tn": 791,
+    "fp": 244,
+    "fn": 84,
+    "tp": 290
+  },
+  "creditcard": {
+    "model": "Random Forest",
+    "yontem": "Orijinal",
+    "f1": 0.8156,
+    "precision": 0.869,
+    "recall": 0.7684,
+    "accuracy": 0.9994,
+    "tn": 56640,
+    "fp": 11,
+    "fn": 22,
+    "tp": 73
+  }
+}

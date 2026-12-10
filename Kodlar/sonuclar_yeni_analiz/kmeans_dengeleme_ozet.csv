@@ -1,0 +1,5 @@
+﻿Veri_Seti,Durum,Satir,Inertia,Silhouette,ARI
+Telco Churn,Orijinal,5634,33487.0,0.2946,-0.066
+Telco Churn,ADASYN (1:1),8259,46348.8,0.247,0.0107
+Credit Card,Orijinal,38178,1279949.8,0.8302,0.5152
+Credit Card,SMOTE (0.2),45360,3081113.3,0.7548,0.3863

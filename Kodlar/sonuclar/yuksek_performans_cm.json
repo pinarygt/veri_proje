@@ -1,0 +1,36 @@
+{
+  "creditcard": {
+    "Veri_Seti": "Credit Card",
+    "Strateji": "Optimize XGBoost (Tam Veri + Eşik=0.13)",
+    "Esik": 0.13,
+    "Accuracy": 0.9996,
+    "Precision": 0.961,
+    "Recall": 0.7789,
+    "Train_F1": 1.0,
+    "F1_Score": 0.8605,
+    "Overfitting_Gap": 0.1395,
+    "ROC_AUC": 0.9742,
+    "PR_AUC": 0.8358,
+    "tn": 56648,
+    "fp": 3,
+    "fn": 21,
+    "tp": 74
+  },
+  "telco": {
+    "Veri_Seti": "Telco Churn",
+    "Strateji": "Optimize Ensemble (FE + CV-Eşik=0.49)",
+    "Esik": 0.49,
+    "Accuracy": 0.7708,
+    "Precision": 0.5507,
+    "Recall": 0.7406,
+    "Train_F1": 0.661,
+    "F1_Score": 0.6317,
+    "Overfitting_Gap": 0.0293,
+    "ROC_AUC": 0.8493,
+    "PR_AUC": 0.6685,
+    "tn": 809,
+    "fp": 226,
+    "fn": 97,
+    "tp": 277
+  }
+}
